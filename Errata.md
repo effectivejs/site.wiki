@@ -1,3 +1,7 @@
+### Item 7
+
+Page 27, Paragraph 3, 1st Sentence: "16-byte" should be "16-bit" (reported by Lon Ingram)
+
 ### Item 9
 
 Note that accidental creation of globals is prevented in ES5 strict mode, because assigning to an unbound variable is an error and throws an exception. (Leaving off a `var` can still lead to nasty bugs if the variable name happens to coincide with a variable that already exists in an outer scope.)
