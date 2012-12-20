@@ -9,3 +9,10 @@ Note that accidental creation of globals is prevented in ES5 strict mode, becaus
 ### Item 45
 
 Another viable implementation approach is to add a prefix string like `"%"`, `"$"`, or `"~"` to every dict entry's internal property name, to ensure that no entry can possibly be stored with the name `"__proto__"`.
+
+### Item 62
+
+A couple broken function references (reported by Alexandre Abreu):
+
+* `downloadABC` calls `downloadFiles23` but it should call `downloadBC`
+* `downloadBC` calls `downloadFile3` but it should call `downloadC`
