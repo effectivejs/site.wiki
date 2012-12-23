@@ -1,3 +1,7 @@
+### Item 6
+
+The `Point` example shouldn't use a truthiness test to initialize its `x` and `y` fields, as Item 54 recommends.
+
 ### Item 7
 
 Page 27, Paragraph 3, 1st Sentence: "16-byte" should be "16-bit" (reported by Lon Ingram)
