@@ -18,6 +18,10 @@ There three code examples that call `buffer.join()` but they should call `buffer
 
 Another viable implementation approach is to add a prefix string like `"%"`, `"$"`, or `"~"` to every dict entry's internal property name, to ensure that no entry can possibly be stored with the name `"__proto__"`.
 
+### Item  55
+
+First extend call needs opts passed in as second argument I think
+
 ### Item 62
 
 A couple broken function references (reported by Alexandre Abreu):
