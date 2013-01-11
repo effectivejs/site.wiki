@@ -14,6 +14,10 @@ Note that accidental creation of globals is prevented in ES5 strict mode, becaus
 
 There three code examples that call `buffer.join()` but they should call `buffer.concat()`. (reported by Brad Jesness)
 
+### Item 44
+
+Page 117, first code example, `Object.getPrototypeOf(o)` should be `Object.getPrototypeOf(x)`
+
 ### Item 45
 
 Another viable implementation approach is to add a prefix string like `"%"`, `"$"`, or `"~"` to every dict entry's internal property name, to ensure that no entry can possibly be stored with the name `"__proto__"`.
