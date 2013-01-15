@@ -10,6 +10,10 @@ Page 27, Paragraph 3, 1st Sentence: "16-byte" should be "16-bit" (reported by Lo
 
 Note that accidental creation of globals is prevented in ES5 strict mode, because assigning to an unbound variable is an error and throws an exception. (Leaving off a `var` can still lead to nasty bugs if the variable name happens to coincide with a variable that already exists in an outer scope.)
 
+### Item 18
+
+Page 59, Paragraph 1, 1st Sentence: "has no property called `name`" should be "has no property called `username`". (reported by Stein Magnus Jodal)
+
 ### Item 25
 
 There three code examples that call `buffer.join()` but they should call `buffer.concat()`. (reported by Brad Jesness)
