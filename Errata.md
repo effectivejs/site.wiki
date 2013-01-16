@@ -18,6 +18,10 @@ Page 59, Paragraph 1, 1st Sentence: "has no property called `name`" should be "h
 
 There three code examples that call `buffer.join()` but they should call `buffer.concat()`. (reported by Brad Jesness)
 
+### Item 36
+
+Page 97, Figure 4.6: The method name on the prototype object should be ".addChild", not "add.child". (reported by Stein Magnus Jodal)
+
 ### Item 44
 
 Page 117, first code example, `Object.getPrototypeOf(o)` should be `Object.getPrototypeOf(x)`
