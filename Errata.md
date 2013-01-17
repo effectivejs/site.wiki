@@ -42,7 +42,7 @@ report({ Hank: 1110100,
 
 ### Item  55
 
-First extend call needs opts passed in as second argument I think
+First `extend()` call needs `opts` passed in as a second argument. This applies to the code examples on both page 151 and 152.
 
 ### Item 62
 
