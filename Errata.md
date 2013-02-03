@@ -12,7 +12,8 @@ Note that accidental creation of globals is prevented in ES5 strict mode, becaus
 
 ### Item 18
 
-Page 59, Paragraph 1, 1st Sentence: "has no property called `name`" should be "has no property called `username`". (reported by Stein Magnus Jodal)
+ - Page 57, Paragraph 4: "binds the `name` parameter" should be "binds the `username` parameter"
+ - Page 59, Paragraph 1, 1st Sentence: "has no property called `name`" should be "has no property called `username`". (reported by Stein Magnus Jodal)
 
 ### Item 25
 
