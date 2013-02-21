@@ -49,7 +49,7 @@ Things to Remember
 
 should be
 
-"The Array constructor behaves differently if its first **and only** argument is a number."
+"The Array constructor behaves differently if its **only** argument is a number."
 
 reported by Hemant Singal
 
