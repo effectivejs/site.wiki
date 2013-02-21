@@ -44,6 +44,7 @@ report({ Hank: 1110100,
 ### Item 52
 
 Things to Remember
+
 "The Array constructor behaves differently if its first argument is a number."
 
 should be
