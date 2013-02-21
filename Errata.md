@@ -41,6 +41,12 @@ report({ Hank: 1110100,
          Billy: 1050200 });
 ```
 
+### Item 52
+
+Things to Remember
+"The Array constructor behaves differently if its first argument is a number."
+should be
+"The Array constructor behaves differently if its first **and only** argument is a number."
 ### Item  55
 
 First `extend()` call needs `opts` passed in as a second argument. This applies to the code examples on both page 151 and 152.
