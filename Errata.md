@@ -1,3 +1,7 @@
+### Preface
+
+The "JavaScript vs ECMAScript" description explains the history as a question of copyright; it is more accurately described as a question of trademark. (reported by [Brian Tingle](http://news.ycombinator.com/item?id=5309793))
+
 ### Item 6
 
 The `Point` example shouldn't use a truthiness test to initialize its `x` and `y` fields, as Item 54 recommends.
