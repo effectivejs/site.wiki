@@ -45,6 +45,29 @@ report({ Hank: 1110100,
          Billy: 1050200 });
 ```
 
+### Item 50
+
+Page 135's takeWhile function (both the regular function and the function added to Array.prototype) use the `break` statement to deal with items in the array that return false from the predicate function passed in. A `continue` statement should be used instead. When the `break` statement is used you get kicked out of the `for` loop and the results array may be return prematurely. See below correction :
+
+``` js
+function takeWhile(a,pred) {
+  "use strict";
+  var results = [], i, n;
+  for (i = 0, n = a.length; i < n; i += 1) {
+    if (!pred(a[i], i)) {
+      continue;
+    }
+    results.push(a[i]);
+  }
+  return results;
+}
+
+// usage
+takeWhile([1,2,3,16,32,4], function(x) {
+  return x < 10;
+});
+// [1, 2, 3, 4]
+```
 ### Item 52
 
 Things to Remember
