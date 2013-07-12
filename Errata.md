@@ -19,9 +19,6 @@ Note that accidental creation of globals is prevented in ES5 strict mode, becaus
  - Page 57, Paragraph 4: "binds the `name` parameter" should be "binds the `username` parameter"
  - Page 59, Paragraph 1, 1st Sentence: "has no property called `name`" should be "has no property called `username`". (reported by Stein Magnus Jodal)
 
-### Item 23
-1st code sample should use call() not apply().
-
 ### Item 25
 
 There three code examples that call `buffer.join()` but they should call `buffer.concat()`. (reported by Brad Jesness)
