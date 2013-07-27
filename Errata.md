@@ -27,6 +27,10 @@ There three code examples that call `buffer.join()` but they should call `buffer
 
 Page 75, 1st paragraph: The technique described is "partial application", not "currying".
 
+### Item 35
+
+Page 95, 2nd paragraph: Change "variables of the constructor" to "parameters of the constructor".
+
 ### Item 36
 
 Page 97, Figure 4.6: The method name on the prototype object should be ".addChild", not "add.child". (reported by Stein Magnus Jodal)
