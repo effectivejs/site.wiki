@@ -35,6 +35,10 @@ Page 95, 2nd paragraph: Change "variables of the constructor" to "parameters of 
 
 Page 97, Figure 4.6: The method name on the prototype object should be ".addChild", not "add.child". (reported by Stein Magnus Jodal)
 
+### Item 37
+
+According to the page "This seemingly simple code has a major but subtle bug: The callback passed to lines.map refers to this, expecting to extract the regexp property of the CSVReader object. But map binds its callback’s receiver to the lines array, which has no such property." However, if the second parameter of map is not in use, the global object (in this case window) associated with callback will be used instead, and not the lines array.  (reported by Tan Gek Hua)
+
 ### Item 44
 
 Page 117, first code example, `Object.getPrototypeOf(o)` should be `Object.getPrototypeOf(x)`
