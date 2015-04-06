@@ -14,6 +14,12 @@ Page 27, Paragraph 3, 1st Sentence: "16-byte" should be "16-bit" (reported by Lo
 
 Note that accidental creation of globals is prevented in ES5 strict mode, because assigning to an unbound variable is an error and throws an exception. (Leaving off a `var` can still lead to nasty bugs if the variable name happens to coincide with a variable that already exists in an outer scope.)
 
+### Item 13
+
+"But as always, the variable declarations are hoisted to the top of the loop."
+
+I believe this should be: "to the top of the function."
+
 ### Item 18
 
  - Page 57, Paragraph 4: "binds the `name` parameter" should be "binds the `username` parameter"
